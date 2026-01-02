@@ -114,8 +114,8 @@
         <?php endif; ?>
 
         <div class="text-center mb-8 float-anim">
-            <img src="public/assets/img/logo.png" alt="Logo Wapandaji" class="h-20 mx-auto brightness-0 invert shadow-2xl">
-            <h1 class="text-white text-2xl font-black mt-4 tracking-widest uppercase">Espace Admin</h1>
+            <img src="public/assets/img/logoo.png" alt="Logo Wapandaji" class="h-20 mx-auto shadow-2xl">
+            <!-- <h1 class="text-white text-2xl font-black mt-4 tracking-widest uppercase">Espace Admin</h1> -->
         </div>
 
         <div class="glass-card p-10">
@@ -185,7 +185,7 @@
                 setTimeout(() => {
                     errorAlert.remove(); // Supprime l'élément du DOM après l'animation
                 }, 500);
-            }, 2000); // 2000ms = 2 secondes
+            }, 2000);
         }
     </script>
 

@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wapandaji - Pour la dignité des femmes</title>
+    <link rel="icon" type="image/png" href="public/assets/img/wapandaji.png">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.cdnfonts.com/css/cooper-bt" rel="stylesheet">
     <style>

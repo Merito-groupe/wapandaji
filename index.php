@@ -1,5 +1,5 @@
 <?php
- 
+
 
 // 1. Inclusion de la base de données
 require_once __DIR__ . '/app/db.php';
@@ -13,10 +13,12 @@ $routes = [
     'actions'      => 'views/actions.php',
     'actualites'   => 'views/pages/actualites.php',
     'article' => 'views/pages/article.php',
-    'contact'      => 'views/pages/contact.php',
+    'contact'      => 'views/contact.php',
+    'a_propos'      => 'views/a_propos.php',
+    'faire_un_don'  => 'views/faire-un-don.php',
     'publications' => 'views/pages/publications.php',
-    'connexion'    => 'connexion.php',         
-    'process_login'=> 'process_login.php'     
+    'connexion'    => 'connexion.php',
+    'process_login' => 'process_login.php'
 ];
 
 // 4. Logique d'affichage
@@ -31,17 +33,17 @@ if (array_key_exists($url, $routes)) {
         } else {
             die("Erreur critique : Le fichier $viewPath est introuvable.");
         }
-    } 
+    }
     // CAS B : Pages publiques standards (AVEC Header/Footer)
     else {
         require_once 'views/layout/header.php';
-        
+
         if (file_exists(__DIR__ . '/' . $viewPath)) {
             require_once __DIR__ . '/' . $viewPath;
         } else {
             echo "<div class='p-20 text-center'>La vue de la page <b>$url</b> est manquante.</div>";
         }
-        
+
         require_once 'views/layout/footer.php';
     }
 } else {

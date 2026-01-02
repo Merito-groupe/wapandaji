@@ -1,11 +1,11 @@
 <?php 
-// views/home.php
+ 
 
-// 1. Inclusion de la section HERO (Slider)
+ 
 include 'sections/hero.php';
 
 // --- CONFIGURATION PARTENAIRES ---
-$baseUrl = "/wapandaji/"; 
+$baseUrl = "/"; 
 $partnerDir = "public/assets/img/partener/";
 $fullPath = $baseUrl . $partnerDir;
 
@@ -122,6 +122,7 @@ $count = count($partner_logos);
 <?php
 // 2. Inclusion de la section STATS
 include 'sections/stats.php';
+include 'partners.php';
 include 'sections/mot_responsable.php';
 include 'sections/actualites_recents.php';
 include 'sections/secteurs_prioritaires.php';

@@ -58,7 +58,7 @@
                         </div>
 
                         <div class="absolute bottom-6 left-6 right-6 p-6 z-20 glass-caption rounded-2xl shadow-lg">
-                            <p class="text-white font-medium text-lg">
+                            <p class="  font-medium text-lg text-[#b54d03] ">
                                 Wapandaji : Au cœur du développement communautaire depuis 2001.
                             </p>
                         </div>

@@ -1,3 +1,9 @@
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+
+
+
+
 <footer class="relative bg-[#0a0f18] text-white pt-20 pb-10 overflow-hidden" id="main-footer">
     <div class="absolute top-0 left-1/4 w-64 h-64 bg-[#62b647]/10 rounded-full blur-[100px]"></div>
     <div class="absolute bottom-0 right-1/4 w-64 h-64 bg-[#b54d03]/10 rounded-full blur-[100px]"></div>
@@ -6,7 +12,7 @@
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16 footer-reveal">
             
             <div class="space-y-6">
-                <img src="public/assets/img/logo.png" alt="Logo Wapandaji" class="h-14 mb-6 brightness-0 invert">
+                <img src="public/assets/img/logoo.png" alt="Logo Wapandaji" class="h-14 mb-6  ">
                 <p class="text-gray-400 text-sm leading-relaxed">
                    Association Wapandaji   : Semer les bonnes actions humanitaires et de développement dans la province du Tanganyika depuis 2001.
                 </p>
