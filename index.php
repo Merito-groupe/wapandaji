@@ -5,13 +5,16 @@
 require_once __DIR__ . '/app/db.php';
 
 // 2. Récupération de l'URL virtuelle
-$url = isset($_GET['url']) ? rtrim($_GET['url'], '/') : 'home';
+$url = isset($_GET['url']) ? trim($_GET['url'], '/') : 'home';
+if ($url === '') {
+    $url = 'home';
+}
 
 // 3. Tableau des routes (Nom de l'URL => Chemin physique du fichier)
 $routes = [
     'home'         => 'views/home.php',
     'actions'      => 'views/actions.php',
-    'actualites'   => 'views/pages/actualites.php',
+    'actualites'   => 'views/actualites.php',
     'article' => 'views/pages/article.php',
     'contact'      => 'views/contact.php',
     'a_propos'      => 'views/a_propos.php',

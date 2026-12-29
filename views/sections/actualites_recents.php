@@ -115,7 +115,7 @@ try {
                                 </div>
                             <?php endif; ?>
 
-                            <a href="article.php?id=<?= $article['id'] ?>" class="btn-read-more">
+                            <a href="article?id=<?= $article['id'] ?>" class="btn-read-more">
                                 Découvrir la suite <i class="fas fa-arrow-right"></i>
                             </a>
                         </div>
